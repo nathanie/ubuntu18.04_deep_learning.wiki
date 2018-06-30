@@ -10,9 +10,11 @@ sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt update
 sudo ubuntu-drivers autoinstall
 
-# installing cuda-toolkit
+restart and run nvidia-smi to verify installation
+# installing cuda and cuda-toolkit
+
 sudo apt install nvidia-cuda-toolkit gcc-6
 
-restart and run nvidia-smi to verify installation
+
 
 
